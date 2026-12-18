@@ -20,7 +20,7 @@ Test API
 Endpoint:
 
 http
-GET http://localhost:8080/api/hello
+GET http://localhost:8080/api/{any_url}
 
 
 Response:
