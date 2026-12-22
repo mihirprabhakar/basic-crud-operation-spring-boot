@@ -11,10 +11,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/students")
+@RequestMapping("/api/students") // common api headers for every api request just like in node js
 public class StudentController {
 
-    private StudentService studentService;
+    private StudentService studentService;//
 
     public StudentController(StudentService studentService) {
         this.studentService = studentService;
