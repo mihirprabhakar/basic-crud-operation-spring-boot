@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/students") // common api headers for every api request just like in node js
+@RequestMapping("/api/students") // common api headers for every api request just like in Node.js
 public class StudentController {
 
     private StudentService studentService;//
@@ -22,11 +22,12 @@ public class StudentController {
 
     @PostMapping("/create")
     public ResponseEntity<Student> createStudent(@RequestBody Student student){
-        System.out.println("Inside Student Controller");
-        Student createdStudent = studentService.createStudent(student);
-        System.out.println("Exiting Student Controller");
+        System.out.println("inside the controller");
+        Student createdStudent=studentService.createStudent(student);
+        System.out.println("outside the controller");
         return ResponseEntity
                 .status(HttpStatus.CREATED)
                 .body(createdStudent);
     }
+
 }

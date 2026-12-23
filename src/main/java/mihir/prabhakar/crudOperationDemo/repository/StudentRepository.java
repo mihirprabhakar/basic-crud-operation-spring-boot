@@ -14,7 +14,7 @@ public class StudentRepository {
 
         s1.setName("Abc");
         s1.setAge(20);
-        s1.setEmail("abc@gmail.com");
+        s1.setEmail("abcd@gmail.com");
         s1.setRollNo(101);
         s1.setSubject("Spring Framework");
 
@@ -22,3 +22,5 @@ public class StudentRepository {
 
     }
 }
+
+//not connected the jpa repo i am just returning basic student object
